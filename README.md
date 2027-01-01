@@ -34,6 +34,11 @@ This will:
 - Create DNS wildcard record (Cloudflare)
 - Setup and start systemd services
 
+## Publishing a release
+
+Set `DEPLOY_HOST` to the server's hostname or SSH alias, then run `bun run deploy`.
+The command checks the server against your SSH known hosts before publishing and again before updating it. Verify and install the server's host key through a trusted channel first.
+
 ## Client Setup (Local machine)
 
 Configure client:
